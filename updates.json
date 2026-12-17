@@ -1,5 +1,31 @@
 {
   "schema": 1,
-  "app": null,
-  "firmware": []
+  "app": {
+    "version": "2.6.32",
+    "date": "2026-12-17",
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.32/PosAzEl-GUR_Setup_v2.6.32.exe",
+    "sha256": "65baa04914311a0a900c0749fe8241b4a134f5e99d5062fcd1a256e5985d1f38",
+    "size": 132692991,
+    "notes": "- Automatic updates: the app checks for new versions at startup and every 6 hours. A green icon appears to the right of Help when a new app version, or new firmware for the connected controller, is available. Click it to update.\n- New ETA item in the axis status: the time each axis needs to reach its target.\n- Axis status alerts now read like the item names: Stuck, Fail, Reversed, Jumps, Min, Max.\n- The Positioning fields no longer shift when you switch to Manual.\n- Larger, easier-to-read status bar.\n- Cross Scan now runs only with the Sun or the Moon as the source. With EasyComm the external program moves the antenna, so Start is disabled.\n- Check for Updates now says \"updated\" when there is nothing new."
+  },
+  "firmware": [
+    {
+      "version": "0.032",
+      "date": "2026-12-15",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.032/azel_0.032-20261215_hw1.0.firm",
+      "sha256": "c9a5fbff1fde0993248fe84c730aede6435cb85fd3945b92412456aa8dd3f9bf",
+      "size": 203589,
+      "notes": "- Smoother tracking of moving targets (Moon, Sun): when an axis gets slightly ahead of the target, it now waits for the target instead of reversing through the gear backlash. Lower tracking error on the sky.\n- A single encoder reading glitch no longer leaves the anti-hunting protection on for the rest of the track.\n- Fixed targets (GO, manual moves, EasyComm) are handled as before.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "hw": "1.000"
+    },
+    {
+      "version": "0.032",
+      "date": "2026-12-15",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.032/azel_0.032-20261215.firm",
+      "sha256": "5491e852d9c2abe2607caac240cb3de69e092b00353d86b20b9aa3709b2bc6dc",
+      "size": 203589,
+      "notes": "- Smoother tracking of moving targets (Moon, Sun): when an axis gets slightly ahead of the target, it now waits for the target instead of reversing through the gear backlash. Lower tracking error on the sky.\n- A single encoder reading glitch no longer leaves the anti-hunting protection on for the rest of the track.\n- Fixed targets (GO, manual moves, EasyComm) are handled as before.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "hw": "1.001"
+    }
+  ]
 }
