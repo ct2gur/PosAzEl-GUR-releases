@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.32",
+    "version": "2.6.33",
     "date": "2026-12-17",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.32/PosAzEl-GUR_Setup_v2.6.32.exe",
-    "sha256": "65baa04914311a0a900c0749fe8241b4a134f5e99d5062fcd1a256e5985d1f38",
-    "size": 132692991,
-    "notes": "- Automatic updates: the app checks for new versions at startup and every 6 hours. A green icon appears to the right of Help when a new app version, or new firmware for the connected controller, is available. Click it to update.\n- New ETA item in the axis status: the time each axis needs to reach its target.\n- Axis status alerts now read like the item names: Stuck, Fail, Reversed, Jumps, Min, Max.\n- The Positioning fields no longer shift when you switch to Manual.\n- Larger, easier-to-read status bar.\n- Cross Scan now runs only with the Sun or the Moon as the source. With EasyComm the external program moves the antenna, so Start is disabled.\n- Check for Updates now says \"updated\" when there is nothing new."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.33/PosAzEl-GUR_Setup_v2.6.33.exe",
+    "sha256": "fd852079830a31fb4d868054e50ccbcc3234a23d9ce7ef0125763d893977b80c",
+    "size": 132691593,
+    "notes": "- Cross Scan: presets saved with the old band frequencies (10368.100 MHz, etc.) now load on the right band with its LO. Before, the Sun preset could show \"IF … is outside the Pluto\".\n- Calibrate: the AZ and EL degrees are shown as in the main window, with the decimal points lined up."
   },
   "firmware": [
     {
