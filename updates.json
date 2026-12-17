@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.34",
+    "version": "2.6.35",
     "date": "2026-12-17",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.34/PosAzEl-GUR_Setup_v2.6.34.exe",
-    "sha256": "ce81c3eb7cfe7960050926e33798363af5eb8c9e01a634a90cec09888e44404a",
-    "size": 132692244,
-    "notes": "- Automatic update fixed: the installer now waits for PosAzEl-GUR to close, and the app reopens normally at the end (before, it could show \"Failed to load Python DLL\" or ask you to close applications)."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.35/PosAzEl-GUR_Setup_v2.6.35.exe",
+    "sha256": "460f5469363135b9848c484de73e9750d720073187b3fa6e8089e8b8268e0ada",
+    "size": 132703618,
+    "notes": "- Controller → Reboot CTRL now asks for confirmation and stops the antenna before restarting the controller.\n- Setup → Sensors: new Speed field for the arrows (Slow by default; they always moved at Fast before).\n- Command error messages now start with \"Failed:\" (some were in Portuguese).\n- Park position, QTH and Pointing Model points are also saved in the controller (needs firmware 0.033), so they stay with the antenna when you change PC."
   },
   "firmware": [
     {
-      "version": "0.032",
-      "date": "2026-12-15",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.032/azel_0.032-20261215_hw1.0.firm",
-      "sha256": "c9a5fbff1fde0993248fe84c730aede6435cb85fd3945b92412456aa8dd3f9bf",
-      "size": 203589,
-      "notes": "- Smoother tracking of moving targets (Moon, Sun): when an axis gets slightly ahead of the target, it now waits for the target instead of reversing through the gear backlash. Lower tracking error on the sky.\n- A single encoder reading glitch no longer leaves the anti-hunting protection on for the rest of the track.\n- Fixed targets (GO, manual moves, EasyComm) are handled as before.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.033",
+      "date": "2026-12-17",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.033/azel_0.033-20261217_hw1.0.firm",
+      "sha256": "7690b34278055463a1da653d6d7944ec6a5bbde176c6b5424499eafe6e4bf190",
+      "size": 204613,
+      "notes": "- The controller now keeps the park position, the station QTH and the Pointing Model points, so they stay with the antenna when you change PC (needs app 2.6.35 or later).\n- Nothing changes in how the antenna moves or tracks.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.032",
-      "date": "2026-12-15",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.032/azel_0.032-20261215.firm",
-      "sha256": "5491e852d9c2abe2607caac240cb3de69e092b00353d86b20b9aa3709b2bc6dc",
-      "size": 203589,
-      "notes": "- Smoother tracking of moving targets (Moon, Sun): when an axis gets slightly ahead of the target, it now waits for the target instead of reversing through the gear backlash. Lower tracking error on the sky.\n- A single encoder reading glitch no longer leaves the anti-hunting protection on for the rest of the track.\n- Fixed targets (GO, manual moves, EasyComm) are handled as before.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.033",
+      "date": "2026-12-17",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.033/azel_0.033-20261217.firm",
+      "sha256": "0fe432caba92ae21362171e1ca4b927e8ced37f8b2d61da5c9dd2b6f47d6458f",
+      "size": 204613,
+      "notes": "- The controller now keeps the park position, the station QTH and the Pointing Model points, so they stay with the antenna when you change PC (needs app 2.6.35 or later).\n- Nothing changes in how the antenna moves or tracks.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
