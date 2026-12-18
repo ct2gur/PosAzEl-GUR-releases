@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.35",
-    "date": "2026-12-17",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.35/PosAzEl-GUR_Setup_v2.6.35.exe",
-    "sha256": "460f5469363135b9848c484de73e9750d720073187b3fa6e8089e8b8268e0ada",
-    "size": 132703618,
-    "notes": "- Controller → Reboot CTRL now asks for confirmation and stops the antenna before restarting the controller.\n- Setup → Sensors: new Speed field for the arrows (Slow by default; they always moved at Fast before).\n- Command error messages now start with \"Failed:\" (some were in Portuguese).\n- Park position, QTH and Pointing Model points are also saved in the controller (needs firmware 0.033), so they stay with the antenna when you change PC."
+    "version": "2.6.36",
+    "date": "2026-12-18",
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.36/PosAzEl-GUR_Setup_v2.6.36.exe",
+    "sha256": "392e68628771f91e9871375be1614aa183c36868a01aaa7d7037047685501590",
+    "size": 132722865,
+    "notes": "- Setup → Time (NTP): turning NTP on (or changing the server) now also sets the Windows clock to sync itself with the same server every 15 minutes, without pressing Set Windows Clock. Windows asks for administrator permission; if you decline, nothing changes and the button is still there.\n- Windows Time now corrects the PC clock within seconds after each measurement (before, Windows applied the correction only once an hour and took hours to remove 0.1 to 0.2 s). If you set it up with 2.6.35, turn NTP off and on once to apply the new setting.\n- Calibrate → Mast Tilt: a RadialScan made with the controller's tilt correction on is now recognized. The app warns, ticks \"Scan made with correction ON\" so the result is added to the correction, and asks before sending only what is left, which would replace the correction.\n- Internal: part of the code moved into separate modules (no change in behavior)."
   },
   "firmware": [
     {
