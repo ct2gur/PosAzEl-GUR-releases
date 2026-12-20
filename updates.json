@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.42",
+    "version": "2.6.43",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.42/PosAzEl-GUR_Setup_v2.6.42.exe",
-    "sha256": "eeb377d42bd169f002ebc66f8e4228484dabefeb20cfbede59dd1ddc0cc1373d",
-    "size": 132766067,
-    "notes": "- The ETA adapts to your motors: it starts from the speed of the selected slew drive type and learns, after each GO, the real speed and the final approach time of each axis and direction. What it learns is also saved in the controller.\n- The ETA no longer shows a far too long time in the first seconds of a GO, while the motor accelerates.\n- The log records the ETA of each GO and, on arrival, how far off it was."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.43/PosAzEl-GUR_Setup_v2.6.43.exe",
+    "sha256": "33a94145fd605e71dc0c783f7850d1c8b7c51c78431bec68591069afd2d7ad65",
+    "size": 132775674,
+    "notes": "- Scan and Auto Scan now search every network card and every IP of the PC, so a controller on a second card or on a second IP of the PC (for example, an older controller still at its factory IP 192.168.0.100) is found.\n- Scan asks by broadcast first and then checks every subnet of the PC.\n- Auto Scan can change the IP of a controller on another network or with the same IP as another one (for example several older controllers at the factory IP 192.168.0.100), without changing the PC's settings.\n- IP Config: Gateway, DNS Server and Connect to are optional.\n- A PC with the same network on two cards (Wi-Fi and a USB adapter) now connects through the card the controller answered on."
   },
   "firmware": [
     {
