@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.43",
+    "version": "2.6.44",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.43/PosAzEl-GUR_Setup_v2.6.43.exe",
-    "sha256": "33a94145fd605e71dc0c783f7850d1c8b7c51c78431bec68591069afd2d7ad65",
-    "size": 132775674,
-    "notes": "- Scan and Auto Scan now search every network card and every IP of the PC, so a controller on a second card or on a second IP of the PC (for example, an older controller still at its factory IP 192.168.0.100) is found.\n- Scan asks by broadcast first and then checks every subnet of the PC.\n- Auto Scan can change the IP of a controller on another network or with the same IP as another one (for example several older controllers at the factory IP 192.168.0.100), without changing the PC's settings.\n- IP Config: Gateway, DNS Server and Connect to are optional.\n- A PC with the same network on two cards (Wi-Fi and a USB adapter) now connects through the card the controller answered on."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.44/PosAzEl-GUR_Setup_v2.6.44.exe",
+    "sha256": "37a80545ba9821f3f7d007f8667e8cec66e8f9b47cbcded7e58887b0d74530f8",
+    "size": 132780414,
+    "notes": "- Setup → GPS: choose the GPS baud rate of the controller (firmware 0.037 or newer): Auto (search) or a fixed rate from 4800 to 230400 baud, stored in the controller.\n- Setup → GPS → Scan: the controller tries every baud rate and shows the one with valid NMEA data; press OK to keep it.\n- Setup → GPS shows the baud rate in use, the NMEA sentences received and the u-blox check (dynamic model Stationary and 1 Hz time pulse, set and saved by the controller when needed)."
   },
   "firmware": [
     {
