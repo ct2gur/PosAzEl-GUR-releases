@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.36",
-    "date": "2026-12-18",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.36/PosAzEl-GUR_Setup_v2.6.36.exe",
-    "sha256": "392e68628771f91e9871375be1614aa183c36868a01aaa7d7037047685501590",
-    "size": 132722865,
-    "notes": "- Setup → Time (NTP): turning NTP on (or changing the server) now also sets the Windows clock to sync itself with the same server every 15 minutes, without pressing Set Windows Clock. Windows asks for administrator permission; if you decline, nothing changes and the button is still there.\n- Windows Time now corrects the PC clock within seconds after each measurement (before, Windows applied the correction only once an hour and took hours to remove 0.1 to 0.2 s). If you set it up with 2.6.35, turn NTP off and on once to apply the new setting.\n- Calibrate → Mast Tilt: a RadialScan made with the controller's tilt correction on is now recognized. The app warns, ticks \"Scan made with correction ON\" so the result is added to the correction, and asks before sending only what is left, which would replace the correction.\n- Internal: part of the code moved into separate modules (no change in behavior)."
+    "version": "2.6.37",
+    "date": "2026-12-20",
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.37/PosAzEl-GUR_Setup_v2.6.37.exe",
+    "sha256": "f46fd2009a5b6413c3917b911e0f33b4356ab1c5055b0cc26a2101d911080aa3",
+    "size": 132735922,
+    "notes": "- Status: the ETA is turned off during the wind stow and whenever the controller is stopped or moved with the arrows (it showed \"99 min\" with the dish already parked in the safe position).\n- The warning icon shown in the Positioning header during the wind stow is now centered in a smaller box.\n- Wind stow: the WIND STOW column now shows where the dish is parked (it showed 0.000° after the stop on arrival).\n- OFFSET fields: values of 10° or more now fit in the field, and you can type at most two digits and three decimals, so the text no longer shifts to the right while you type.\n- Controller → Auto Scan: finds every controller on the network without typing the Product ID, and connects to the one you pick. The manual Scan is unchanged.\n- Wind stow: it cannot be turned on without the station location (QTH Locator or a GPS with a fix), and a warning says so. The normal PARK does not need it.\n- IP Config: on the local network, the message now shows the local IP the app connects to instead of the domain name.\n- Wind stow: the settings are also saved in the controller with firmware 0.034, so they stay with the antenna when you change PC.\n- Mast Tilt: the \"Scan made with correction ON\" box is gone. A scan made with the correction on can no longer be applied: press Disable, repeat the RadialScan and apply the RAW result. Apply always replaces the correction."
   },
   "firmware": [
     {
-      "version": "0.033",
-      "date": "2026-12-17",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.033/azel_0.033-20261217_hw1.0.firm",
-      "sha256": "7690b34278055463a1da653d6d7944ec6a5bbde176c6b5424499eafe6e4bf190",
-      "size": 204613,
-      "notes": "- The controller now keeps the park position, the station QTH and the Pointing Model points, so they stay with the antenna when you change PC (needs app 2.6.35 or later).\n- Nothing changes in how the antenna moves or tracks.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.034",
+      "date": "2026-12-20",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.034/azel_0.034-20261220_hw1.0.firm",
+      "sha256": "dbb10d8d1e92c72320b82422335123826083c3189ed582ed5a1995af0cf4f5a8",
+      "size": 205125,
+      "notes": "- The controller now keeps the wind stow settings (on/off, wind limits, antenna type and offset angle), so they stay with the antenna when you change PC (needs app 2.6.37 or later).\n- Nothing changes in how the antenna moves or tracks: the app still does the wind stow.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.033",
-      "date": "2026-12-17",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.033/azel_0.033-20261217.firm",
-      "sha256": "0fe432caba92ae21362171e1ca4b927e8ced37f8b2d61da5c9dd2b6f47d6458f",
-      "size": 204613,
-      "notes": "- The controller now keeps the park position, the station QTH and the Pointing Model points, so they stay with the antenna when you change PC (needs app 2.6.35 or later).\n- Nothing changes in how the antenna moves or tracks.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.034",
+      "date": "2026-12-20",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.034/azel_0.034-20261220.firm",
+      "sha256": "13e50e1ab10a748215553026584fa2231fc5ac4ca98282d169bec64ff6c997bb",
+      "size": 205125,
+      "notes": "- The controller now keeps the wind stow settings (on/off, wind limits, antenna type and offset angle), so they stay with the antenna when you change PC (needs app 2.6.37 or later).\n- Nothing changes in how the antenna moves or tracks: the app still does the wind stow.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
