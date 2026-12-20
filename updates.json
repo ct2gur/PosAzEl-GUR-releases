@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.46",
+    "version": "2.6.47",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.46/PosAzEl-GUR_Setup_v2.6.46.exe",
-    "sha256": "5e185bf33e7cc29a5bb28c87573de65d28b8239b3ac8f33e5c73624432972921",
-    "size": 132794684,
-    "notes": "- Time from the GPS: with the GPS on and a fix with 6 or more satellites, the app takes the time from the controller's GPS instead of the NTP server (needs controller firmware 0.039 or later).\n- The app manages both sources: it uses the GPS only when its time is steady, checks it against NTP when there is internet and measures the receiver delay, falls back to NTP, and keeps the last correction when neither is available.\n- The UTC clock tooltip shows the time source in use (GPS, NTP or HOLD).\n- New weather source: Weather Underground. Use your own weather station (for example a Bresser 5-in-1) through its station ID and your free WU API key (Setup → Meteo). Temperature, humidity and pressure for the refraction, and wind speed, gusts and direction every 2 minutes for the wind stow. If the station stops reporting, the app falls back to Open-Meteo."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.47/PosAzEl-GUR_Setup_v2.6.47.exe",
+    "sha256": "00fbccea4d2fd267ea140a23f9b5949c0f58e55dbc7c58ed02898cf134706ca8",
+    "size": 132796729,
+    "notes": "- New: WU-Station-Test.exe, a small tool to check a weather station on Weather Underground before using it with the app. Run it on the PC of the station owner, enter the station ID, the WU API key and the altitude: it reads the station for 10 minutes as the app does and saves a report to send back (the key is never shown nor saved).\n- No change in the app itself."
   },
   "firmware": [
     {
