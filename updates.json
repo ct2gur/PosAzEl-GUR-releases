@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.37",
+    "version": "2.6.38",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.37/PosAzEl-GUR_Setup_v2.6.37.exe",
-    "sha256": "f46fd2009a5b6413c3917b911e0f33b4356ab1c5055b0cc26a2101d911080aa3",
-    "size": 132735922,
-    "notes": "- Status: the ETA is turned off during the wind stow and whenever the controller is stopped or moved with the arrows (it showed \"99 min\" with the dish already parked in the safe position).\n- The warning icon shown in the Positioning header during the wind stow is now centered in a smaller box.\n- Wind stow: the WIND STOW column now shows where the dish is parked (it showed 0.000° after the stop on arrival).\n- OFFSET fields: values of 10° or more now fit in the field, and you can type at most two digits and three decimals, so the text no longer shifts to the right while you type.\n- Controller → Auto Scan: finds every controller on the network without typing the Product ID, and connects to the one you pick. The manual Scan is unchanged.\n- Wind stow: it cannot be turned on without the station location (QTH Locator or a GPS with a fix), and a warning says so. The normal PARK does not need it.\n- IP Config: on the local network, the message now shows the local IP the app connects to instead of the domain name.\n- Wind stow: the settings are also saved in the controller with firmware 0.034, so they stay with the antenna when you change PC.\n- Mast Tilt: the \"Scan made with correction ON\" box is gone. A scan made with the correction on can no longer be applied: press Disable, repeat the RadialScan and apply the RAW result. Apply always replaces the correction."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.38/PosAzEl-GUR_Setup_v2.6.38.exe",
+    "sha256": "9b0ebe824bfc43de5eeae05eacf0c8f33cebe1d9b418f90a9fbd7a5e628e2b85",
+    "size": 132746075,
+    "notes": "- EME: the built-in list of DX stations is no longer copied into config.json, so an updated CALL3.TXT (DB button) now gives the current locators. Stations you saved yourself are kept and still take priority.\n- Positioner faults: the app now saves the minute before and the minute after each axis fault (STUCK, REV, JUMP...) in track_logs\\fault_<date>.csv, with the position, target, error and speed of each axis, so a rare fault shows what the motor did.\n- Mast Tilt: with firmware 0.035 the controller also keeps when the correction was applied and from which RadialScan file, and the window shows it under the state.\n- The controller board version is shown as 1.1 / 1.0 instead of 1.001 / 1.000."
   },
   "firmware": [
     {
-      "version": "0.034",
+      "version": "0.035",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.034/azel_0.034-20261220_hw1.0.firm",
-      "sha256": "dbb10d8d1e92c72320b82422335123826083c3189ed582ed5a1995af0cf4f5a8",
-      "size": 205125,
-      "notes": "- The controller now keeps the wind stow settings (on/off, wind limits, antenna type and offset angle), so they stay with the antenna when you change PC (needs app 2.6.37 or later).\n- Nothing changes in how the antenna moves or tracks: the app still does the wind stow.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.035/azel_0.035-20261220_hw1.0.firm",
+      "sha256": "76efb09a67f202924706b312e24ce46882369b5ff20bfb58fd984ab8400c4b9d",
+      "size": 205893,
+      "notes": "- Large EL-only moves (GO, wind stow and back): the AZ now stays where it is while the EL moves and makes its small correction at the end. Before, it made slow back-and-forth corrections during the whole move, worst near the zenith, which could end in an AZ STUCK fault in strong wind.\n- The mast tilt correction now keeps when it was applied and from which RadialScan file (needs app 2.6.38 or later). A correction applied with an older firmware is kept.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.034",
+      "version": "0.035",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.034/azel_0.034-20261220.firm",
-      "sha256": "13e50e1ab10a748215553026584fa2231fc5ac4ca98282d169bec64ff6c997bb",
-      "size": 205125,
-      "notes": "- The controller now keeps the wind stow settings (on/off, wind limits, antenna type and offset angle), so they stay with the antenna when you change PC (needs app 2.6.37 or later).\n- Nothing changes in how the antenna moves or tracks: the app still does the wind stow.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.035/azel_0.035-20261220_hw1.1.firm",
+      "sha256": "0e39c058cd52607aada8951159bf1dc77ee7d46b4026900f2827291eb494e8b1",
+      "size": 205893,
+      "notes": "- Large EL-only moves (GO, wind stow and back): the AZ now stays where it is while the EL moves and makes its small correction at the end. Before, it made slow back-and-forth corrections during the whole move, worst near the zenith, which could end in an AZ STUCK fault in strong wind.\n- The mast tilt correction now keeps when it was applied and from which RadialScan file (needs app 2.6.38 or later). A correction applied with an older firmware is kept.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
