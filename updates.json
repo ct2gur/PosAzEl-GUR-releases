@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.41",
+    "version": "2.6.42",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.41/PosAzEl-GUR_Setup_v2.6.41.exe",
-    "sha256": "16bed8a207f81a158fc7f939fc2d5d2e5f30fc1eccd77f30be4238e14b6ef01e",
-    "size": 132759465,
-    "notes": "- After a reinstall or on another PC, the weather data is fetched as soon as the location is read from the controller (it stayed on MANUAL for 15 minutes).\n- The same case: a wind stow enabled in the controller now stays enabled in the app."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.42/PosAzEl-GUR_Setup_v2.6.42.exe",
+    "sha256": "eeb377d42bd169f002ebc66f8e4228484dabefeb20cfbede59dd1ddc0cc1373d",
+    "size": 132766067,
+    "notes": "- The ETA adapts to your motors: it starts from the speed of the selected slew drive type and learns, after each GO, the real speed and the final approach time of each axis and direction. What it learns is also saved in the controller.\n- The ETA no longer shows a far too long time in the first seconds of a GO, while the motor accelerates.\n- The log records the ETA of each GO and, on arrival, how far off it was."
   },
   "firmware": [
     {
