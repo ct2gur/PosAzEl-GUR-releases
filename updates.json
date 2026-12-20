@@ -10,21 +10,21 @@
   },
   "firmware": [
     {
-      "version": "0.037",
+      "version": "0.039",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.037/azel_0.037-20261220_hw1.0.firm",
-      "sha256": "c27bb124fce75dd2350a7bddf82e665ffd2afdb96ff694e2bdaa5081e75c7b33",
-      "size": 208965,
-      "notes": "- GPS baud rate: Auto (the controller searches 4800 to 230400 baud until valid NMEA data arrives) or a fixed rate, set in Setup → GPS (needs app 2.6.44 or later). Before, the GPS had to send at 9600 baud. Controllers updated from an older firmware start in Auto; the park position and QTH stored in the controller are kept.\n- Setup → GPS → Scan: the controller tries every baud rate and reports the one with valid NMEA data.\n- u-blox GPS receivers: the controller checks the dynamic model and the time pulse, and when they differ sets them to Stationary and 1 Hz and saves them in the receiver.\n- USB: the controller's USB port no longer reports a serial number, so Windows keeps the same COM port for it (it may get a new COM number once after this update).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.039/azel_0.039-20261220_hw1.0.firm",
+      "sha256": "65e01131b32e2e73f2b9622565fc972c8b50b5667019428a81b19d53fe897b1c",
+      "size": 209221,
+      "notes": "- GPS time for the app: the controller keeps the last GPS time and when it arrived, so the app can take the time from the GPS instead of an NTP server (app 2.6.46 or later).\n- GPS baud rate 9600 by default (the most common rate today), also on controllers updated from firmware older than 0.037. Auto stays available in Setup → GPS (from firmware 0.038).\n- GPS Scan and Auto search from 4800 to 115200 baud; 230400 only as a fixed rate (from firmware 0.038).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.037",
+      "version": "0.039",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.037/azel_0.037-20261220_hw1.1.firm",
-      "sha256": "f8a2760f8e6f35cca144076f39687e26463f131c43feca6d750273e9ca693612",
-      "size": 208965,
-      "notes": "- GPS baud rate: Auto (the controller searches 4800 to 230400 baud until valid NMEA data arrives) or a fixed rate, set in Setup → GPS (needs app 2.6.44 or later). Before, the GPS had to send at 9600 baud. Controllers updated from an older firmware start in Auto; the park position and QTH stored in the controller are kept.\n- Setup → GPS → Scan: the controller tries every baud rate and reports the one with valid NMEA data.\n- u-blox GPS receivers: the controller checks the dynamic model and the time pulse, and when they differ sets them to Stationary and 1 Hz and saves them in the receiver.\n- USB: the controller's USB port no longer reports a serial number, so Windows keeps the same COM port for it (it may get a new COM number once after this update).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.039/azel_0.039-20261220_hw1.1.firm",
+      "sha256": "cad484b510eb120820eff8b87848bb994312431dcfd6c962fe4b78ea13d52d26",
+      "size": 209221,
+      "notes": "- GPS time for the app: the controller keeps the last GPS time and when it arrived, so the app can take the time from the GPS instead of an NTP server (app 2.6.46 or later).\n- GPS baud rate 9600 by default (the most common rate today), also on controllers updated from firmware older than 0.037. Auto stays available in Setup → GPS (from firmware 0.038).\n- GPS Scan and Auto search from 4800 to 115200 baud; 230400 only as a fixed rate (from firmware 0.038).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
