@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.40",
+    "version": "2.6.41",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.40/PosAzEl-GUR_Setup_v2.6.40.exe",
-    "sha256": "df6cfb4ae44aa5dd1cf1c7a394266c74ae4d4e53a96b8f779a1015980ffddac9",
-    "size": 132759583,
-    "notes": "- EME: the window opens faster.\n- EME: the band and the dish diameter are now also saved in the controller, so the beamwidth, the gain and the tracker margin come back on another PC or after a reinstall."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.41/PosAzEl-GUR_Setup_v2.6.41.exe",
+    "sha256": "16bed8a207f81a158fc7f939fc2d5d2e5f30fc1eccd77f30be4238e14b6ef01e",
+    "size": 132759465,
+    "notes": "- After a reinstall or on another PC, the weather data is fetched as soon as the location is read from the controller (it stayed on MANUAL for 15 minutes).\n- The same case: a wind stow enabled in the controller now stays enabled in the app."
   },
   "firmware": [
     {
