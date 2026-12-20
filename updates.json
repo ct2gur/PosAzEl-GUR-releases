@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.44",
+    "version": "2.6.46",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.44/PosAzEl-GUR_Setup_v2.6.44.exe",
-    "sha256": "37a80545ba9821f3f7d007f8667e8cec66e8f9b47cbcded7e58887b0d74530f8",
-    "size": 132780414,
-    "notes": "- Setup → GPS: choose the GPS baud rate of the controller (firmware 0.037 or newer): Auto (search) or a fixed rate from 4800 to 230400 baud, stored in the controller.\n- Setup → GPS → Scan: the controller tries every baud rate and shows the one with valid NMEA data; press OK to keep it.\n- Setup → GPS shows the baud rate in use, the NMEA sentences received and the u-blox check (dynamic model Stationary and 1 Hz time pulse, set and saved by the controller when needed)."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.46/PosAzEl-GUR_Setup_v2.6.46.exe",
+    "sha256": "5e185bf33e7cc29a5bb28c87573de65d28b8239b3ac8f33e5c73624432972921",
+    "size": 132794684,
+    "notes": "- Time from the GPS: with the GPS on and a fix with 6 or more satellites, the app takes the time from the controller's GPS instead of the NTP server (needs controller firmware 0.039 or later).\n- The app manages both sources: it uses the GPS only when its time is steady, checks it against NTP when there is internet and measures the receiver delay, falls back to NTP, and keeps the last correction when neither is available.\n- The UTC clock tooltip shows the time source in use (GPS, NTP or HOLD).\n- New weather source: Weather Underground. Use your own weather station (for example a Bresser 5-in-1) through its station ID and your free WU API key (Setup → Meteo). Temperature, humidity and pressure for the refraction, and wind speed, gusts and direction every 2 minutes for the wind stow. If the station stops reporting, the app falls back to Open-Meteo."
   },
   "firmware": [
     {
