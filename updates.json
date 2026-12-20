@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.39",
+    "version": "2.6.40",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.39/PosAzEl-GUR_Setup_v2.6.39.exe",
-    "sha256": "c4a579227a973589937d65f7858a2d3f47b367ad149ee21629c2c50f11139497",
-    "size": 132756479,
-    "notes": "- Slewdrive: the slew drive type, the priority, the speed at 100 % and the last Run test are now also saved in the controller, so they come back on another PC or after a reinstall (firmware 0.033 or later).\n- EME: the Tracker margin box and its percentage are now also saved in the controller.\n- EME: a DX station saved by hand is also written to CALL3.TXT, and it is kept when CALL3.TXT is updated (DB) or imported."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.40/PosAzEl-GUR_Setup_v2.6.40.exe",
+    "sha256": "df6cfb4ae44aa5dd1cf1c7a394266c74ae4d4e53a96b8f779a1015980ffddac9",
+    "size": 132759583,
+    "notes": "- EME: the window opens faster.\n- EME: the band and the dish diameter are now also saved in the controller, so the beamwidth, the gain and the tracker margin come back on another PC or after a reinstall."
   },
   "firmware": [
     {
