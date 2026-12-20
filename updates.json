@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.38",
+    "version": "2.6.39",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.38/PosAzEl-GUR_Setup_v2.6.38.exe",
-    "sha256": "9b0ebe824bfc43de5eeae05eacf0c8f33cebe1d9b418f90a9fbd7a5e628e2b85",
-    "size": 132746075,
-    "notes": "- EME: the built-in list of DX stations is no longer copied into config.json, so an updated CALL3.TXT (DB button) now gives the current locators. Stations you saved yourself are kept and still take priority.\n- Positioner faults: the app now saves the minute before and the minute after each axis fault (STUCK, REV, JUMP...) in track_logs\\fault_<date>.csv, with the position, target, error and speed of each axis, so a rare fault shows what the motor did.\n- Mast Tilt: with firmware 0.035 the controller also keeps when the correction was applied and from which RadialScan file, and the window shows it under the state.\n- The controller board version is shown as 1.1 / 1.0 instead of 1.001 / 1.000."
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.39/PosAzEl-GUR_Setup_v2.6.39.exe",
+    "sha256": "c4a579227a973589937d65f7858a2d3f47b367ad149ee21629c2c50f11139497",
+    "size": 132756479,
+    "notes": "- Slewdrive: the slew drive type, the priority, the speed at 100 % and the last Run test are now also saved in the controller, so they come back on another PC or after a reinstall (firmware 0.033 or later).\n- EME: the Tracker margin box and its percentage are now also saved in the controller.\n- EME: a DX station saved by hand is also written to CALL3.TXT, and it is kept when CALL3.TXT is updated (DB) or imported."
   },
   "firmware": [
     {
