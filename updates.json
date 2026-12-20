@@ -10,21 +10,21 @@
   },
   "firmware": [
     {
-      "version": "0.035",
+      "version": "0.037",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.035/azel_0.035-20261220_hw1.0.firm",
-      "sha256": "76efb09a67f202924706b312e24ce46882369b5ff20bfb58fd984ab8400c4b9d",
-      "size": 205893,
-      "notes": "- Large EL-only moves (GO, wind stow and back): the AZ now stays where it is while the EL moves and makes its small correction at the end. Before, it made slow back-and-forth corrections during the whole move, worst near the zenith, which could end in an AZ STUCK fault in strong wind.\n- The mast tilt correction now keeps when it was applied and from which RadialScan file (needs app 2.6.38 or later). A correction applied with an older firmware is kept.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.037/azel_0.037-20261220_hw1.0.firm",
+      "sha256": "c27bb124fce75dd2350a7bddf82e665ffd2afdb96ff694e2bdaa5081e75c7b33",
+      "size": 208965,
+      "notes": "- GPS baud rate: Auto (the controller searches 4800 to 230400 baud until valid NMEA data arrives) or a fixed rate, set in Setup → GPS (needs app 2.6.44 or later). Before, the GPS had to send at 9600 baud. Controllers updated from an older firmware start in Auto; the park position and QTH stored in the controller are kept.\n- Setup → GPS → Scan: the controller tries every baud rate and reports the one with valid NMEA data.\n- u-blox GPS receivers: the controller checks the dynamic model and the time pulse, and when they differ sets them to Stationary and 1 Hz and saves them in the receiver.\n- USB: the controller's USB port no longer reports a serial number, so Windows keeps the same COM port for it (it may get a new COM number once after this update).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.035",
+      "version": "0.037",
       "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.035/azel_0.035-20261220_hw1.1.firm",
-      "sha256": "0e39c058cd52607aada8951159bf1dc77ee7d46b4026900f2827291eb494e8b1",
-      "size": 205893,
-      "notes": "- Large EL-only moves (GO, wind stow and back): the AZ now stays where it is while the EL moves and makes its small correction at the end. Before, it made slow back-and-forth corrections during the whole move, worst near the zenith, which could end in an AZ STUCK fault in strong wind.\n- The mast tilt correction now keeps when it was applied and from which RadialScan file (needs app 2.6.38 or later). A correction applied with an older firmware is kept.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.037/azel_0.037-20261220_hw1.1.firm",
+      "sha256": "f8a2760f8e6f35cca144076f39687e26463f131c43feca6d750273e9ca693612",
+      "size": 208965,
+      "notes": "- GPS baud rate: Auto (the controller searches 4800 to 230400 baud until valid NMEA data arrives) or a fixed rate, set in Setup → GPS (needs app 2.6.44 or later). Before, the GPS had to send at 9600 baud. Controllers updated from an older firmware start in Auto; the park position and QTH stored in the controller are kept.\n- Setup → GPS → Scan: the controller tries every baud rate and reports the one with valid NMEA data.\n- u-blox GPS receivers: the controller checks the dynamic model and the time pulse, and when they differ sets them to Stationary and 1 Hz and saves them in the receiver.\n- USB: the controller's USB port no longer reports a serial number, so Windows keeps the same COM port for it (it may get a new COM number once after this update).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
