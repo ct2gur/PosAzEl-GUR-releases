@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.6.47",
-    "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.47/PosAzEl-GUR_Setup_v2.6.47.exe",
-    "sha256": "00fbccea4d2fd267ea140a23f9b5949c0f58e55dbc7c58ed02898cf134706ca8",
-    "size": 132796729,
-    "notes": "- New: WU-Station-Test.exe, a small tool to check a weather station on Weather Underground before using it with the app. Run it on the PC of the station owner, enter the station ID, the WU API key and the altitude: it reads the station for 10 minutes as the app does and saves a report to send back (the key is never shown nor saved).\n- No change in the app itself."
+    "version": "2.6.49",
+    "date": "2026-12-21",
+    "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/v2.6.49/PosAzEl-GUR_Setup_v2.6.49.exe",
+    "sha256": "d5d596c6d09cbf2bbb5d185b6a4acd717eaed36abe6c1e0d6bdb6b17d93bb850",
+    "size": 132815950,
+    "notes": "- New encoder: ACCNT QY3806-485RTU, 16 bit (\"QY3806-RTU 16b\" in Setup > Sensors), for azimuth and elevation. Needs controller firmware 0.041. Not yet tested with a real encoder. The QY3806-ABS (SSI, 5 V) looks the same but does not work with the controller.\n- Setup > Sensors: a Reset button for the encoder or inclinometer of each axis, always with a confirmation. On the BRT38 encoders the angle is saved before the reset and set again after it. Needs controller firmware 0.041 and the reset wire of the encoder on pin 3 of its connector.\n- A message at startup when PosAzEl-GUR is already open: the controller accepts only one connection, so a second window could never connect.\n- The GPS receiver delay is saved only when it changes, instead of hundreds of times a day.\n- Steady GPS position: the app shows and uses the average of the GPS readings instead of each one, so the position and altitude no longer change every second and get more precise with time. It starts again when the antenna moves to another place.\n- The QTH locator from the GPS always has 10 characters, in the app and in the controller.\n- Fixed: when the connection to the controller was lost, the time source jumped between GPS and NTP every second.\n- Fixed: opening the QTH Locator window replaced the exact coordinates with the centre of the locator square.\n- Fixed: connecting to another controller sent it the station settings of the previous one (EME band and dish, Auto margin, slew drive, Pointing Model points). They are now kept for each controller.\n- Fixed: in Configure IP, an address refused by the controller looked as if it had been applied. The app now shows the error.\n- Works best with controller firmware 0.041."
   },
   "firmware": [
     {
-      "version": "0.039",
-      "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.039/azel_0.039-20261220_hw1.0.firm",
-      "sha256": "65e01131b32e2e73f2b9622565fc972c8b50b5667019428a81b19d53fe897b1c",
-      "size": 209221,
-      "notes": "- GPS time for the app: the controller keeps the last GPS time and when it arrived, so the app can take the time from the GPS instead of an NTP server (app 2.6.46 or later).\n- GPS baud rate 9600 by default (the most common rate today), also on controllers updated from firmware older than 0.037. Auto stays available in Setup → GPS (from firmware 0.038).\n- GPS Scan and Auto search from 4800 to 115200 baud; 230400 only as a fixed rate (from firmware 0.038).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.041",
+      "date": "2026-12-21",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.041/azel_0.041-20261221_hw1.0.firm",
+      "sha256": "6b910066125c479c6a9e41604e67676331443366d9e4f27e798f2ca37c7f5ff3",
+      "size": 212805,
+      "notes": "- New encoder: ACCNT QY3806-485RTU, 16 bit, for azimuth and elevation. The controller finds its baud rate and sets it to 115200. Not yet tested with a real encoder.\n- Encoder reset: on request from the app (2.6.49 or later), the controller drives pin 3 of the encoder connector to reset the encoder of one axis. Only with the antenna stopped.\n- The controller checks a new IP address before using it: an address, mask, gateway or DNS that cannot work is refused and the network settings stay as they were.\n- DHCP with an empty IP address keeps the fallback address, so the controller can still be reached when there is no DHCP server. An unusable address saved by older firmware goes back to the factory settings (DHCP, 192.168.0.100 without a DHCP server).\n- The network settings can be read and changed over the controller's USB port, to recover a controller that cannot be found on the network.\n- GPS position: the controller averages the readings of the fixed antenna, so the position no longer moves by a few metres every second and gets more precise with time.\n- GPS modules that are compatible with u-blox but are not genuine are now recognised and set to the stationary mode too.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.000"
     },
     {
-      "version": "0.039",
-      "date": "2026-12-20",
-      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.039/azel_0.039-20261220_hw1.1.firm",
-      "sha256": "cad484b510eb120820eff8b87848bb994312431dcfd6c962fe4b78ea13d52d26",
-      "size": 209221,
-      "notes": "- GPS time for the app: the controller keeps the last GPS time and when it arrived, so the app can take the time from the GPS instead of an NTP server (app 2.6.46 or later).\n- GPS baud rate 9600 by default (the most common rate today), also on controllers updated from firmware older than 0.037. Auto stays available in Setup → GPS (from firmware 0.038).\n- GPS Scan and Auto search from 4800 to 115200 baud; 230400 only as a fixed rate (from firmware 0.038).\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
+      "version": "0.041",
+      "date": "2026-12-21",
+      "url": "https://github.com/ct2gur/PosAzEl-GUR-releases/releases/download/fw-0.041/azel_0.041-20261221_hw1.1.firm",
+      "sha256": "acabc57b557d8becd3d6ba8d3ee189def56cd49a20d28ab3532e36dd9a4187b8",
+      "size": 212805,
+      "notes": "- New encoder: ACCNT QY3806-485RTU, 16 bit, for azimuth and elevation. The controller finds its baud rate and sets it to 115200. Not yet tested with a real encoder.\n- Encoder reset: on request from the app (2.6.49 or later), the controller drives pin 3 of the encoder connector to reset the encoder of one axis. Only with the antenna stopped.\n- The controller checks a new IP address before using it: an address, mask, gateway or DNS that cannot work is refused and the network settings stay as they were.\n- DHCP with an empty IP address keeps the fallback address, so the controller can still be reached when there is no DHCP server. An unusable address saved by older firmware goes back to the factory settings (DHCP, 192.168.0.100 without a DHCP server).\n- The network settings can be read and changed over the controller's USB port, to recover a controller that cannot be found on the network.\n- GPS position: the controller averages the readings of the fixed antenna, so the position no longer moves by a few metres every second and gets more precise with time.\n- GPS modules that are compatible with u-blox but are not genuine are now recognised and set to the stationary mode too.\n- For controller boards v1.0 and v1.1: the app downloads the right file for your board.",
       "hw": "1.001"
     }
   ]
